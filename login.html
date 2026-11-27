@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Mahitech</title>
+    <style>
+        .menubar {
+            background-color: rgb(10, 30, 80);
+            width: 100%;
+            position: fixed;
+            top: 0px;
+        }
+
+        body {
+            padding-top: 60px;
+        }
+
+        a {
+            color: white;
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: red;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="menubar">
+        <table align="center" width="60%" height="45">
+            <tr>
+                <th><a href="index.html">HOME</a></th>
+                <th><a href="about.html">ABOUT</a></th>
+                <th><a href="register.html">REGISTER</a></th>
+                <th><a href="login.html">LOGIN</a></th>
+                <th><a href="contact.html">CONTACT</a></th>
+                <th><a href="product.html">COURSES</a></th>
+            </tr>
+        </table>
+    </div>
+
+    <h2 align="center">Login to Your Account</h2>
+    <form action="index.html" method="get">
+        <table border="4" bordercolor="purple" align="center" width="700">
+            <tr>
+                <td>
+                    <h2 align="center">Login</h2>
+
+                    <table width="100%" cellpadding="8">
+                        <tr>
+                            <td><b>Email:</b></td>
+                            <td><input type="email" name="email" size="30" placeholder="Enter your email" required></td>
+                        </tr>
+                        <tr>
+                            <td><b>Password:</b></td>
+                            <td><input type="password" name="pass" size="30" placeholder="Enter password" pattern="12345" title="Password incorrect! Aadi registration kra." required></td>
+                        </tr>
+                        <tr>
+                            <td colspan="2" align="center">
+                                <input type="submit" value="Login">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="2" align="center">
+                                Don't have an account? <a href="register.html" style="color:blue;">Register Here</a>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+    </form>
+
+</body>
+</html>

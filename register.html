@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Mahitech</title>
+    <style>
+        .menubar {
+            background-color: rgb(10, 30, 80);
+            width: 100%;
+            position: fixed;
+            top: 0px;
+        }
+
+        body {
+            padding-top: 60px;
+        }
+
+        a {
+            color: white;
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: red;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="menubar">
+        <table align="center" width="60%" height="45">
+            <tr>
+                <th><a href="index.html">HOME</a></th>
+                <th><a href="about.html">ABOUT</a></th>
+                <th><a href="register.html">REGISTER</a></th>
+                <th><a href="login.html">LOGIN</a></th>
+                <th><a href="contact.html">CONTACT</a></th>
+                <th><a href="product.html">COURSES</a></th>
+            </tr>
+        </table>
+    </div>
+
+    <form action="login.html" method="get">
+        <table border="1" bordercolor="purple" align="center" width="580">
+            <tr>
+                <td>
+                    <h2 align="center">Mahitech Student Registration</h2>
+
+                    <table width="100%" cellpadding="8">
+                        <tr>
+                            <td width="32%"><b>First Name:</b></td>
+                            <td><input type="text" name="fname" size="42" placeholder="Enter name here" required></td>
+                        </tr>
+                        <tr>
+                            <td><b>Last Name:</b></td>
+                            <td><input type="text" name="lname" size="42" required></td>
+                        </tr>
+                        <tr>
+                            <td><b>Email:</b></td>
+                            <td><input type="email" name="email" size="42" placeholder="Enter your email" required ></td>
+                        </tr>
+                        <tr>
+                            <td><b>Mobile No:</b></td>
+                            <td><input type="tel" name="mobile" size="42" maxlength="10" placeholder="10 digit number"></td>
+                        </tr>
+                        <tr>
+                            <td><b>Password:</b></td>
+                            <td><input type="password" name="pass" size="42" required placeholder="Enter your password">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><b>Gender:</b></td>
+                            <td>
+                                <input type="radio" name="gen1" value="Male"> Male
+                                <input type="radio" name="gen1" value="Female"> Female
+                                <input type="radio" name="gen1" value="Other"> Other
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><b>Qualification:</b></td>
+                            <td>
+                                <select name="qualification">
+                                    <option value="">Select Qualification</option>
+                                    <option value="BCS">BCS / B.Sc</option>
+                                    <option value="BCA">BCA</option>
+                                    <option value="MCA">MCA / M.Sc</option>
+                                    <option value="BE">BE / B.Tech</option>
+                                </select>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><b>Course:</b></td>
+                            <td>
+                                <select name="course">
+                                    <option value="">Select Course</option>
+                                    <option value="DotNet">Full Stack .NET</option>
+                                    <option value="Java">Java Full Stack</option>
+                                    <option value="Python">Python</option>
+                                    <option value="Web">Web Designing</option>
+                                    <option value="SQL">SQL Server</option>
+                                    <option value="Data">Data Analytics</option>
+                                    <option value="AI">AI Basics</option>
+                                </select>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><b>Skills:</b></td>
+                            <td>
+                                <input type="checkbox" name="skills" value="DotNet"> DotNet
+                                <input type="checkbox" name="skills" value="C#"> C#
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><b>City:</b></td>
+                            <td>
+                                <select name="city">
+                                    <option value="">Select Your City</option>
+                                    <option value="Jalgaon">Jalgaon</option>
+                                    <option value="Nashik">Nashik</option>
+                                    <option value="Lonavla">Lonavla</option>
+                                    <option value="Nagpur">Nagpur</option>
+                                </select>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><b>DOB:</b></td>
+                            <td><input type="date" name="dob"></td>
+                        </tr>
+                        <tr>
+                            <td valign="top"><b>Address:</b></td>
+                            <td><textarea name="address" rows="3" cols="40" placeholder="Enter full address"></textarea></td>
+                        </tr>
+                        <tr>
+                            <td><b>Upload Adhar:</b></td>
+                            <td><input type="file" name="file"></td>
+                        </tr>
+                        <tr>
+                            <td colspan="2">
+                                <input type="checkbox" name="terms" required> I agree to the Terms & Conditions
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="2" align="center">
+                                <input type="submit" value="Sign Up">
+                                <input type="reset" value="Reset">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="2" align="center">
+                                Already have an account? <a href="login.html">Login Here</a>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+    </form>
+
+</body>
+</html>
